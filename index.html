@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>University of Aberdeen Mumbai</title>
+  <meta name="description" content="Join the University of Aberdeen in India. UK degrees on a campus that blends Scottish heritage with Indian innovation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="images/hero.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- 1. HEADER -->
+  <header class="site-header">
+    <div class="container header-row">
+      <a href="#" class="logo"><img src="images/logo.png" alt="University of Aberdeen Mumbai" width="170" height="76"></a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <a href="#">Study</a>
+        <a href="#">Admission</a>
+        <a href="#">About Us</a>
+        <a href="#">Alumni</a>
+        <a href="#">Contact Us</a>
+        <a href="#" class="btn btn-yellow">Apply Now</a>
+      </nav>
+    </div>
+    <div class="uk-link-row">
+      <span class="line"></span>
+      <a href="#" class="uk-link">University of Aberdeen UK</a>
+      <span class="line"></span>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO SLIDER -->
+    <section class="hero" aria-label="Highlights">
+      <div class="slides">
+        <article class="slide is-active">
+          <img src="images/hero.jpg" alt="Mumbai skyline" width="1299" height="443">
+          <div class="slide-caption">
+            <h1>Join the University of Aberdeen in India</h1>
+            <p>Global challenges are waiting for new ways of thinking. Discover your true north and start creating a more inclusive and sustainable world <a href="#" class="arrow" aria-label="Learn more">&rarr;</a></p>
+          </div>
+        </article>
+        <article class="slide">
+          <img src="images/hero.jpg" alt="Mumbai skyline" width="1299" height="443" loading="lazy">
+          <div class="slide-caption">
+            <h2>Slide 2 title</h2>
+            <p>Replace this text with the second slide content <a href="#" class="arrow" aria-label="Learn more">&rarr;</a></p>
+          </div>
+        </article>
+        <article class="slide">
+          <img src="images/hero.jpg" alt="Mumbai skyline" width="1299" height="443" loading="lazy">
+          <div class="slide-caption">
+            <h2>Slide 3 title</h2>
+            <p>Replace this text with the third slide content <a href="#" class="arrow" aria-label="Learn more">&rarr;</a></p>
+          </div>
+        </article>
+      </div>
+      <button class="slider-btn prev" aria-label="Previous slide">&#10094;</button>
+      <button class="slider-btn next" aria-label="Next slide">&#10095;</button>
+      <div class="dots" role="tablist"></div>
+    </section>
+
+    <!-- 3. STATS CARDS -->
+    <section class="stats">
+      <div class="container cards-3">
+        <article class="card card-dark">
+          <img src="images/stat.jpg" alt="" width="286" height="152" loading="lazy">
+          <div class="card-body">
+            <h3>Top 20</h3>
+            <p>Ranked among the best global universities.</p>
+          </div>
+        </article>
+        <article class="card card-dark">
+          <img src="images/stat.jpg" alt="" width="286" height="152" loading="lazy">
+          <div class="card-body">
+            <h3>Top 10</h3>
+            <p>Globally for graduate employability.</p>
+          </div>
+        </article>
+        <article class="card card-dark">
+          <img src="images/stat.jpg" alt="" width="286" height="152" loading="lazy">
+          <div class="card-body">
+            <h3>95%</h3>
+            <p>Of graduates are employed or in further study 15 months after graduation.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. DISCOVER ABERDEEN MUMBAI -->
+    <section class="discover">
+      <div class="container narrow">
+        <h2 class="section-title">Discover Aberdeen Mumbai</h2>
+        <p class="lead">At the core of the Aberdeen Mumbai campus is the Graduate Research Hub, dedicated to nurturing the next generation of scholars. We provide a stimulating, interdisciplinary environment where students can hone their research skills and tackle pressing global issues. Our comprehensive support system and cutting-edge resources empower you to excel in your field and make a lasting impact. Discover how our tailored programs can help you achieve your academic and professional aspirations.</p>
+
+        <!-- Click-to-load video: set YOUR YouTube ID in data-video-id -->
+        <div class="video" data-video-id="YOUR_VIDEO_ID">
+          <img src="images/video-thumb.jpg" alt="Aberdeen Mumbai campus video" width="899" height="300" loading="lazy">
+          <button class="play" aria-label="Play video"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. WHY CHOOSE ABERDEEN -->
+    <section class="why">
+      <div class="container">
+        <h2 class="section-title dark-line">Why Choose Aberdeen</h2>
+        <p class="sub">Discover a campus that blends Scottish heritage with Indian innovation. A global education awaits!</p>
+        <div class="cards-3" id="why-grid"><!-- cards rendered from script.js data --></div>
+        <a href="#" class="btn btn-blue">Explore More</a>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
