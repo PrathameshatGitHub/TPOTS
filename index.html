@@ -9,12 +9,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="images/hero.jpg">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.min.css">
   <script src="script.js" defer></script>
 </head>
 <body>
 
-  <!-- 1. HEADER -->
   <header class="site-header">
     <div class="container header-row">
       <a href="#" class="logo"><img src="images/logo.png" alt="University of Aberdeen Mumbai" width="170" height="76"></a>
@@ -25,7 +24,7 @@
         <a href="#">About Us</a>
         <a href="#">Alumni</a>
         <a href="#">Contact Us</a>
-        <a href="#" class="btn btn-yellow">Apply Now</a>
+        <button type="button" class="btn btn-yellow" data-modal-open="enquiry-modal">Apply Now</button>
       </nav>
     </div>
     <div class="uk-link-row">
@@ -36,25 +35,24 @@
   </header>
 
   <main>
-    <!-- 2. HERO SLIDER -->
     <section class="hero" aria-label="Highlights">
       <div class="slides">
         <article class="slide is-active">
-          <img src="images/hero.jpg" alt="Mumbai skyline" width="1299" height="443">
+          <img src="images/hero.jpg" srcset="images/hero.jpg 1299w" sizes="100vw" alt="Mumbai skyline overlooking the University of Aberdeen campus" width="1299" height="443" fetchpriority="high" loading="eager">
           <div class="slide-caption">
             <h1>Join the University of Aberdeen in India</h1>
             <p>Global challenges are waiting for new ways of thinking. Discover your true north and start creating a more inclusive and sustainable world <a href="#" class="arrow" aria-label="Learn more">&rarr;</a></p>
           </div>
         </article>
         <article class="slide">
-          <img src="images/hero.jpg" alt="Mumbai skyline" width="1299" height="443" loading="lazy">
+          <img src="images/hero.jpg" srcset="images/hero.jpg 1299w" sizes="100vw" alt="University of Aberdeen Mumbai campus view" width="1299" height="443" loading="lazy">
           <div class="slide-caption">
             <h2>Slide 2 title</h2>
             <p>Replace this text with the second slide content <a href="#" class="arrow" aria-label="Learn more">&rarr;</a></p>
           </div>
         </article>
         <article class="slide">
-          <img src="images/hero.jpg" alt="Mumbai skyline" width="1299" height="443" loading="lazy">
+          <img src="images/hero.jpg" srcset="images/hero.jpg 1299w" sizes="100vw" alt="Global education at Aberdeen Mumbai" width="1299" height="443" loading="lazy">
           <div class="slide-caption">
             <h2>Slide 3 title</h2>
             <p>Replace this text with the third slide content <a href="#" class="arrow" aria-label="Learn more">&rarr;</a></p>
@@ -66,25 +64,24 @@
       <div class="dots" role="tablist"></div>
     </section>
 
-    <!-- 3. STATS CARDS -->
     <section class="stats">
       <div class="container cards-3">
         <article class="card card-dark">
-          <img src="images/stat.jpg" alt="" width="286" height="152" loading="lazy">
+          <img src="images/stat.jpg" srcset="images/stat.jpg 286w" sizes="(min-width:900px) 33vw, (min-width:700px) 50vw, 100vw" alt="Historic University of Aberdeen campus archway" width="286" height="152" loading="lazy">
           <div class="card-body">
             <h3>Top 20</h3>
             <p>Ranked among the best global universities.</p>
           </div>
         </article>
         <article class="card card-dark">
-          <img src="images/stat.jpg" alt="" width="286" height="152" loading="lazy">
+          <img src="images/stat.jpg" srcset="images/stat.jpg 286w" sizes="(min-width:900px) 33vw, (min-width:700px) 50vw, 100vw" alt="University of Aberdeen campus grounds and students" width="286" height="152" loading="lazy">
           <div class="card-body">
             <h3>Top 10</h3>
             <p>Globally for graduate employability.</p>
           </div>
         </article>
         <article class="card card-dark">
-          <img src="images/stat.jpg" alt="" width="286" height="152" loading="lazy">
+          <img src="images/stat.jpg" srcset="images/stat.jpg 286w" sizes="(min-width:900px) 33vw, (min-width:700px) 50vw, 100vw" alt="University of Aberdeen graduates and academic building" width="286" height="152" loading="lazy">
           <div class="card-body">
             <h3>95%</h3>
             <p>Of graduates are employed or in further study 15 months after graduation.</p>
@@ -93,30 +90,330 @@
       </div>
     </section>
 
-    <!-- 4. DISCOVER ABERDEEN MUMBAI -->
+    <section class="why">
+      <div class="container">
+        <h2 class="section-title dark-line">Why Choose Aberdeen</h2>
+        <p class="sub">Discover a campus that blends Scottish heritage with Indian innovation. A global education awaits!</p>
+        <div class="cards-3" id="why-grid"></div>
+        <a href="#" class="btn btn-blue">Explore More</a>
+      </div>
+    </section>
+
     <section class="discover">
       <div class="container narrow">
         <h2 class="section-title">Discover Aberdeen Mumbai</h2>
         <p class="lead">At the core of the Aberdeen Mumbai campus is the Graduate Research Hub, dedicated to nurturing the next generation of scholars. We provide a stimulating, interdisciplinary environment where students can hone their research skills and tackle pressing global issues. Our comprehensive support system and cutting-edge resources empower you to excel in your field and make a lasting impact. Discover how our tailored programs can help you achieve your academic and professional aspirations.</p>
 
-        <!-- Click-to-load video: set YOUR YouTube ID in data-video-id -->
         <div class="video" data-video-id="YOUR_VIDEO_ID">
-          <img src="images/video-thumb.jpg" alt="Aberdeen Mumbai campus video" width="899" height="300" loading="lazy">
+          <img src="images/video-thumb.jpg" srcset="images/video-thumb.jpg 899w" sizes="(min-width:900px) 900px, 100vw" alt="Aberdeen Mumbai campus video" width="899" height="300" loading="lazy">
           <button class="play" aria-label="Play video"></button>
         </div>
       </div>
     </section>
 
-    <!-- 5. WHY CHOOSE ABERDEEN -->
-    <section class="why">
+    <section class="programmes">
       <div class="container">
-        <h2 class="section-title dark-line">Why Choose Aberdeen</h2>
-        <p class="sub">Discover a campus that blends Scottish heritage with Indian innovation. A global education awaits!</p>
-        <div class="cards-3" id="why-grid"><!-- cards rendered from script.js data --></div>
-        <a href="#" class="btn btn-blue">Explore More</a>
+        <h2 class="section-title light-title">Our Programmes</h2>
+        <div class="cards-2">
+          <article class="card card-dark card-prog">
+            <img src="images/card.jpg" alt="Undergraduate Programmes" width="520" height="280" loading="lazy">
+            <div class="card-body">
+              <h3>Undergraduate Programmes</h3>
+              <p>Explore our globally recognised undergraduate degrees designed to build strong academic foundations and real-world skills in Mumbai.</p>
+              <a href="#" class="card-link">See More <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+          <article class="card card-dark card-prog">
+            <img src="images/stat.jpg" alt="Postgraduate Programmes" width="520" height="280" loading="lazy">
+            <div class="card-body">
+              <h3>Postgraduate Programmes</h3>
+              <p>Advance your career with specialised postgraduate degrees combining Scottish academic heritage with industry-focused research.</p>
+              <a href="#" class="card-link">See More <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="split-band">
+      <div class="container">
+        <h2 class="section-title left-title dark-line">Careers and Employability</h2>
+        <div class="split-grid">
+          <div class="split-media">
+            <img src="images/stat.jpg" alt="Students collaborating on campus" width="520" height="360" loading="lazy">
+          </div>
+          <div class="split-copy">
+            <p>Our dedicated Careers and Employability team connects students with leading global employers, internships, and industry mentorship from day one.</p>
+            <p>From CV workshops and mock interviews to alumni networking and career fairs, we equip graduates with the confidence and skills to thrive worldwide.</p>
+            <a href="#" class="btn btn-yellow">See More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-media">
+            <img src="images/hero.jpg" alt="University of Aberdeen Mumbai campus" width="460" height="320" loading="lazy">
+          </div>
+          <div class="cta-content">
+            <h2>Ready to Move Forward?</h2>
+            <p>Have questions about admissions, programmes, or campus life in Mumbai? Connect with our admissions team to get personalised guidance.</p>
+            <button type="button" class="btn btn-yellow" data-modal-open="enquiry-modal">Enquire Now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="student-life">
+      <div class="container">
+        <h2 class="section-title dark-line">Students Life at Aberdeen</h2>
+        <p class="sub">Experience a vibrant, supportive campus community with global opportunities, clubs, and cultural exchange.</p>
+        <div class="cards-2">
+          <article class="card card-dark">
+            <img src="images/card.jpg" alt="Global Scholars Program" width="520" height="260" loading="lazy">
+            <div class="card-body">
+              <h3>Global Scholars Program</h3>
+              <p>Connect with peers across Aberdeen's international campuses through exchange projects, leadership workshops, and cross-cultural collaboration.</p>
+            </div>
+          </article>
+          <article class="card card-dark">
+            <img src="images/stat.jpg" alt="Global Scholars Program" width="520" height="260" loading="lazy">
+            <div class="card-body">
+              <h3>Global Scholars Program</h3>
+              <p>Join student-led societies, sports clubs, and cultural events that bring together Scottish traditions and Mumbai's dynamic energy.</p>
+            </div>
+          </article>
+          <article class="card card-dark">
+            <img src="images/video-thumb.jpg" alt="Global Scholars Program" width="520" height="260" loading="lazy">
+            <div class="card-body">
+              <h3>Global Scholars Program</h3>
+              <p>Access modern study spaces, collaborative labs, and dedicated student wellbeing services designed to support every step of your journey.</p>
+            </div>
+          </article>
+          <article class="card card-dark">
+            <img src="images/card.jpg" alt="Global Scholars Program" width="520" height="260" loading="lazy">
+            <div class="card-body">
+              <h3>Global Scholars Program</h3>
+              <p>Benefit from mentoring, peer-assisted learning, and community outreach initiatives that help you grow inside and outside the classroom.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="split-band">
+      <div class="container">
+        <h2 class="section-title left-title dark-line">Discover Our Alumni</h2>
+        <div class="split-grid">
+          <div class="split-media">
+            <img src="images/stat.jpg" alt="University of Aberdeen graduates" width="520" height="360" loading="lazy">
+          </div>
+          <div class="split-copy">
+            <p>Join a global network of Aberdeen alumni making an impact across business, science, technology, policy, and the arts in over 130 countries.</p>
+            <p>Our graduates stay connected through regional chapters, mentoring programmes, and lifelong career support.</p>
+            <a href="#" class="btn btn-yellow">See More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="latest-news">
+      <div class="container">
+        <h2 class="section-title dark-line">Latest News</h2>
+        <div class="news-grid">
+          <article class="card card-light news-featured">
+            <img src="images/card.jpg" alt="New Global Scholars Program" width="540" height="300" loading="lazy">
+            <div class="card-body">
+              <h3>New Global Scholars Program</h3>
+              <p>The University of Aberdeen Mumbai launches a new interdisciplinary scholarship and exchange initiative connecting students in India and Scotland.</p>
+              <a href="#" class="news-link">Read more about the Global Scholars Program <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+          <div class="news-list">
+            <article class="news-item">
+              <img src="images/stat.jpg" alt="Campus research showcase" width="120" height="84" loading="lazy">
+              <div class="news-item-body">
+                <h3><a href="#">Graduate Research Hub Opens New Innovation Labs in Mumbai</a></h3>
+                <p>New collaborative facilities support sustainable energy and data science research.</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="images/video-thumb.jpg" alt="Industry partnership" width="120" height="84" loading="lazy">
+              <div class="news-item-body">
+                <h3><a href="#">Aberdeen Announces Industry Partnership for Student Internships</a></h3>
+                <p>Expanded placement pathways across finance, engineering, and technology.</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="images/card.jpg" alt="Open day announcement" width="120" height="84" loading="lazy">
+              <div class="news-item-body">
+                <h3><a href="#">Upcoming Mumbai Campus Open Day for 2026 Applicants</a></h3>
+                <p>Meet faculty members, tour the campus, and learn about scholarships.</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="images/hero.jpg" alt="Alumni leadership summit" width="120" height="84" loading="lazy">
+              <div class="news-item-body">
+                <h3><a href="#">Annual Alumni Leadership Summit Welcomes Global Speakers</a></h3>
+                <p>Graduates gather in Mumbai to share insights on global careers.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-media">
+            <img src="images/video-thumb.jpg" alt="University of Aberdeen Mumbai skyline" width="460" height="320" loading="lazy">
+          </div>
+          <div class="cta-content">
+            <h2>Feeling Inspired?</h2>
+            <p>Take the next step toward earning a world-class UK degree in the heart of Mumbai. Start your application today.</p>
+            <button type="button" class="btn btn-yellow" data-modal-open="enquiry-modal">Apply Now</button>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-info">
+        <a href="#" class="footer-logo">
+          <img src="images/logo.png" alt="University of Aberdeen Mumbai" width="190" height="85" loading="lazy">
+        </a>
+        <address class="footer-address">
+          University of Aberdeen – Mumbai Campus<br>
+          Bandra Kurla Complex, Mumbai 400051, India
+        </address>
+        <p class="footer-tel">Tel: <a href="tel:+911212121212">+91-1212121212</a></p>
+        <div class="footer-links">
+          <a href="#">Contact Us</a>
+          <a href="#">Student Policies</a>
+        </div>
+      </div>
+      <div class="footer-social">
+        <h2>Connect With Us</h2>
+        <div class="social-icons">
+          <a href="#" aria-label="X (Twitter)">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5zm8.75 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <div class="container legal-row">
+        <a href="#">Privacy</a>
+        <a href="#">Accessibility</a>
+        <a href="#">Cookies</a>
+        <span>&copy; University of Aberdeen</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="enquiry-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-dialog" tabindex="-1">
+      <div class="modal-header">
+        <h2 id="modal-title">Register your interest</h2>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-form-view">
+        <form id="enquiry-form" novalidate>
+          <div class="form-grid">
+            <div class="form-field form-field-full">
+              <label for="lead-role">I am enquiring as <span class="req" aria-hidden="true">*</span></label>
+              <select id="lead-role" name="role" required>
+                <option value="">Select an option</option>
+                <option value="prospective-student">Prospective Student</option>
+                <option value="parent">Parent / Guardian</option>
+                <option value="counsellor">School Counsellor / Agent</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="lead-level">Level of interest <span class="req" aria-hidden="true">*</span></label>
+              <select id="lead-level" name="level" required>
+                <option value="">Select an option</option>
+                <option value="undergraduate">Undergraduate</option>
+                <option value="postgraduate">Postgraduate</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="lead-programme">Programme of interest <span class="req" aria-hidden="true">*</span></label>
+              <select id="lead-programme" name="programme" required>
+                <option value="">Select an option</option>
+                <option value="business">Business &amp; Management</option>
+                <option value="computing">Computing &amp; Data Science</option>
+                <option value="engineering">Engineering</option>
+                <option value="finance">Finance &amp; Economics</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="lead-first">First name <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="lead-first" name="firstName" required autocomplete="given-name">
+            </div>
+            <div class="form-field">
+              <label for="lead-last">Last name <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="lead-last" name="lastName" required autocomplete="family-name">
+            </div>
+            <div class="form-field">
+              <label for="lead-country">Country <span class="req" aria-hidden="true">*</span></label>
+              <select id="lead-country" name="country" required autocomplete="country-name">
+                <option value="">Select an option</option>
+                <option value="india">India</option>
+                <option value="uk">United Kingdom</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="lead-city">City <span class="req" aria-hidden="true">*</span></label>
+              <select id="lead-city" name="city" required>
+                <option value="">Select an option</option>
+                <option value="mumbai">Mumbai</option>
+                <option value="delhi">Delhi</option>
+                <option value="bengaluru">Bengaluru</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="lead-phone">Phone number <span class="req" aria-hidden="true">*</span></label>
+              <input type="tel" id="lead-phone" name="phone" required autocomplete="tel" value="+91">
+            </div>
+            <div class="form-field">
+              <label for="lead-email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input type="email" id="lead-email" name="email" required autocomplete="email">
+            </div>
+          </div>
+          <div class="modal-footer">
+            <p class="modal-consent">By clicking the button below, you agree to receive communications via Email/Call/WhatsApp/SMS about this academic program and other academic programs from University of Aberdeen or its trusted third-party partners and service providers. <a href="#">Privacy Policy</a></p>
+            <button type="submit" class="btn btn-yellow modal-submit">Submit</button>
+          </div>
+        </form>
+      </div>
+      <div class="modal-thanks-view" hidden>
+        <div class="thanks-banner">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M8.5 12.5l2.5 2.5 4.5-5"/>
+          </svg>
+          <div>
+            <h3>Thank you for registering your interest</h3>
+            <p>We&rsquo;ll send you helpful information and updates about this programme, the application process, and more.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 </body>
 </html>
