@@ -24,9 +24,10 @@ a{color:inherit;text-decoration:none}
 .main-nav{display:none;position:absolute;top:100%;left:0;right:0;z-index:10;flex-direction:column;align-items:flex-start;gap:1rem;padding:1.2rem;background:var(--navy);color:#c9d3e0;font-weight:500}
 .main-nav.open{display:flex}
 .main-nav a:not(.btn):hover{color:#fff}
-.uk-link-row{display:flex;align-items:center;gap:1.5rem;padding-bottom:.4rem}
-.uk-link-row .line{flex:1;height:2px;background:#0c3550}
-.uk-link{color:var(--yellow);font-weight:600;text-decoration:underline dotted;text-underline-offset:4px}
+.uk-link-row{display:flex;align-items:center;gap:1.2rem;padding-bottom:.9rem}
+.uk-link-row .line{flex:1;height:1px;background:#0c3550}
+.uk-link-row .line-short{flex:0 0 11%;min-width:44px}
+.uk-link{color:var(--yellow);font-weight:600;font-size:.95rem;text-decoration:underline dotted;text-underline-offset:4px}
 
 .hero{position:relative;background:var(--navy-deep);overflow:hidden}
 .slide{display:none;position:relative}
@@ -60,8 +61,8 @@ a{color:inherit;text-decoration:none}
 .section-title::after{content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:86px;height:4px;background:var(--yellow)}
 .section-title.dark-line::after{background:#5b5a2f}
 .section-title.light-title{color:var(--yellow)}
-.section-title.left-title{text-align:left}
-.section-title.left-title::after{left:0;transform:none}
+.section-title.left-title{text-align:left;padding-bottom:.75rem;margin-bottom:1.8rem}
+.section-title.left-title::after{left:0;transform:none;width:56px;height:3px}
 .why .section-title{margin-bottom:1.5rem}
 .sub{text-align:center;font-size:.9rem;margin:0 0 2.2rem}
 .card-light{background:var(--cream);color:#2d2d2d}
@@ -81,18 +82,19 @@ a{color:inherit;text-decoration:none}
 .card-link:hover{text-decoration:underline}
 
 .split-band{background:var(--mist);padding:4rem 0 4.5rem}
-.split-grid{display:grid;grid-template-columns:1fr;gap:2.5rem;align-items:center}
-.split-media img{width:100%;aspect-ratio:13/9;object-fit:cover;border-radius:var(--radius)}
-.split-copy p{margin:0 0 1.2rem;font-size:.98rem}
-.split-copy .btn{margin-top:.5rem}
+.split-grid{display:grid;grid-template-columns:1fr;gap:2.5rem;align-items:start}
+.split-media img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px}
+.split-copy p{margin:0 0 1.2rem;font-size:.95rem;line-height:1.65;color:#2f3a40}
+.split-copy .btn{margin-top:.6rem;padding:.65rem 1.8rem}
 
 .cta-band{background:#fff;padding:4rem 0}
 .cta-banner{position:relative;display:grid;grid-template-columns:1fr;align-items:center}
 .cta-media{position:relative;z-index:2}
-.cta-media img{width:100%;aspect-ratio:16/11;object-fit:cover;border-radius:var(--radius) var(--radius) 0 0;box-shadow:0 14px 32px rgba(5,42,63,.22)}
-.cta-content{background:var(--navy-deep);color:#fff;border-radius:0 0 var(--radius) var(--radius);padding:2rem 1.5rem}
-.cta-content h2{margin:0 0 1rem;color:var(--yellow);font-size:1.7rem}
-.cta-content p{margin:0 0 1.6rem;font-size:.98rem;max-width:520px}
+.cta-media img{width:100%;aspect-ratio:16/11;object-fit:cover;border-radius:14px 14px 0 0;box-shadow:0 10px 28px rgba(0,0,0,.28)}
+.cta-content{background:var(--navy-deep);color:#fff;border-radius:0 0 14px 14px;padding:2rem 1.5rem}
+.cta-content h2{margin:0 0 1.4rem;color:var(--yellow);font-size:1.75rem;position:relative;padding-bottom:.9rem}
+.cta-content h2::after{content:"";position:absolute;left:0;bottom:0;width:76px;height:4px;background:#4a6b78;border-radius:2px}
+.cta-content p{margin:0 0 1.6rem;font-size:.98rem;max-width:580px}
 
 .student-life{background:#fff;padding:4rem 0 4.5rem}
 .student-life .section-title{margin-bottom:1.2rem}
@@ -169,10 +171,10 @@ a{color:inherit;text-decoration:none}
 }
 @media (min-width:900px){
   .cards-3{grid-template-columns:repeat(3,1fr)}
-  .split-grid{grid-template-columns:1fr 1.1fr}
+  .split-grid{grid-template-columns:1.15fr 1fr}
   .news-grid{grid-template-columns:1.05fr 1fr}
-  .cta-banner{grid-template-columns:420px 1fr}
-  .cta-media img{border-radius:var(--radius)}
-  .cta-content{border-radius:var(--radius);padding:3rem 3rem 3rem 5.5rem;margin-left:-3.5rem}
+  .cta-banner{grid-template-columns:300px 1fr}
+  .cta-media img{border-radius:14px}
+  .cta-content{border-radius:14px;padding:2.8rem 3rem 2.8rem 9.5rem;margin-left:-7.5rem}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
